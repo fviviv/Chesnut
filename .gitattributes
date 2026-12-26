@@ -1,0 +1,61 @@
+
+# ==========================================
+# Chesnut - Git Attributes
+# ==========================================
+
+# Normalize text files to LF in the repository
+* text=auto
+
+# C/C++ source files
+*.h       text
+*.hpp     text
+*.cpp     text
+*.cc      text
+*.c       text
+*.inl     text
+
+# Build configuration files
+*.lua     text
+*.py      text
+*.bat     text eol=crlf
+*.cmd     text eol=crlf
+*.sh      text eol=lf
+*.cmake   text
+CMakeLists.txt text
+*.yml     text
+*.yaml    text
+*.json    text
+*.xml     text
+*.md      text
+*.txt     text
+
+# Visual Studio project files
+*.sln     text eol=crlf
+*.vcxproj text
+*.filters text
+*.props   text
+*.targets text
+
+# Binary files
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.bmp     binary
+*.tga     binary
+*.dds     binary
+*.ico     binary
+
+*.obj     binary
+*.fbx     binary
+*.gltf    text
+*.glb     binary
+*.wav     binary
+*.mp3     binary
+*.ogg     binary
+
+*.dll     binary
+*.lib     binary
+*.exe     binary
+*.pdb     binary
+*.zip     binary
+*.7z      binary

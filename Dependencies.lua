@@ -1,2 +1,2 @@
--- Hazel Dependencies
+-- Chesnut Dependencies
 IncludeDir = {}

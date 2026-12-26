@@ -4,6 +4,7 @@ bin/
 bin-int/
 
 # Project files
+*.sln
 *.slnx
 *.vcxproj
 *.vcxproj.filters

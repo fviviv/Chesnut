@@ -1,0 +1,2 @@
+-- Hazel Dependencies
+IncludeDir = {}
